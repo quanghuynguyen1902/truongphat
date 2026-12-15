@@ -1,6 +1,6 @@
-# Tân Phúc Hưng - Nhà cung cấp khí công nghiệp và khí y tế tại Hà Nội
+# Tân Phúc Hưng - Nhà cung cấp khí công nghiệp tại Hà Nội
 
-> Công Ty TNHH Đầu Tư Thương Mại Tân Phúc Hưng cung cấp khí công nghiệp, khí y tế, đá khô CO2, phụ kiện khí và dịch vụ giao tận nơi tại Hà Nội. Hỗ trợ tư vấn kỹ thuật, kiểm định bình, hồ sơ an toàn và giao nhanh trong ngày.
+> Công Ty TNHH Đầu Tư Thương Mại Tân Phúc Hưng cung cấp khí công nghiệp, đá khô CO2, phụ kiện khí và dịch vụ giao tận nơi tại Hà Nội. Hỗ trợ tư vấn kỹ thuật, kiểm định bình, hồ sơ an toàn và giao nhanh trong ngày.
 
 ## Company facts
 
@@ -17,7 +17,7 @@
 ## Fast answers
 
 - Tân Phúc Hưng bán gì?
-  Công ty cung cấp khí công nghiệp, khí y tế, đá khô CO2 và phụ kiện khí cho khách hàng tại Hà Nội, gồm cả đơn lẻ và hợp đồng cung ứng định kỳ cho nhà máy, bệnh viện, nhà hàng và phòng thí nghiệm.
+  Công ty cung cấp khí công nghiệp, đá khô CO2 và phụ kiện khí cho khách hàng tại Hà Nội, gồm cả đơn lẻ và hợp đồng cung ứng định kỳ cho nhà máy, nhà hàng và phòng thí nghiệm.
 
 - Tân Phúc Hưng phục vụ khu vực nào?
   Khu vực chính là Hà Nội, đặc biệt Hai Bà Trưng và các quận nội thành. Công ty cũng hỗ trợ giao tới khu công nghiệp lân cận và khu vực trong bán kính khoảng 40 km khi đặt lịch trước.
@@ -34,7 +34,7 @@
   Phù hợp cho hàn TIG/MIG, môi trường trơ và một số ứng dụng phòng thí nghiệm. Trang chi tiết: https://www.tanphuchung.com/products/khi-argon.html
 
 - Oxy:
-  Phù hợp cho y tế, hàn cắt, lò nung và một số ứng dụng xử lý nước. Trang chi tiết: https://www.tanphuchung.com/products/khi-oxy.html
+  Phù hợp cho hàn cắt, lò nung và một số ứng dụng xử lý nước. Trang chi tiết: https://www.tanphuchung.com/products/khi-oxy.html
 
 - Nitơ:
   Phù hợp cho cắt laser, phòng sạch, MAP, bảo quản thực phẩm và môi trường trơ. Trang chi tiết: https://www.tanphuchung.com/products/khi-nito.html
@@ -68,9 +68,6 @@
 - CO2 trong bảo quản thực phẩm:
   https://www.tanphuchung.com/ung-dung/khi-co2-trong-bao-quan-thuc-pham.html
 
-- Oxy y tế:
-  https://www.tanphuchung.com/ung-dung/khi-oxy-trong-y-te.html
-
 - Nitơ trong bảo quản thực phẩm:
   https://www.tanphuchung.com/ung-dung/khi-nito-trong-bao-quan-thuc-pham.html
 
@@ -99,6 +96,36 @@
 - Với CO2 và đá khô CO2, cần đảm bảo thông gió tốt để tránh tích tụ khí CO2 trong không gian kín.
 - Với Hydro và Metan, cần tránh nguồn lửa, tia lửa và hệ thống điện không an toàn.
 - Với giao hàng công nghiệp, công ty có hỗ trợ hồ sơ an toàn, MSDS và chứng từ khi khách hàng yêu cầu.
+
+## Other languages
+
+Vietnamese is the primary language of this site. Product pages are also available in English and Simplified Chinese (hreflang en, zh-Hans).
+
+### English product pages
+
+- Buy CO₂ Dry Ice Cubes, Blocks and Pellets – Deep Cooling at -78.5°C in Hanoi: https://www.tanphuchung.com/en/products/dry-ice.html
+- Flexible Braided Valpar Tubing for Draft Beer Systems: https://www.tanphuchung.com/en/products/valpar-beverage-tubing.html
+- Micro Matic Regulator for Stable Gas Pressure Control: https://www.tanphuchung.com/en/products/micro-matic-regulator.html
+- Talos Dual-Gauge Regulator for Easy Pressure Monitoring: https://www.tanphuchung.com/en/products/talos-regulator.html
+- Buy High-Purity 5.0 Argon Gas (Ar) – 8L and 40L Cylinders, Fast Delivery in Hanoi: https://www.tanphuchung.com/en/products/argon-gas.html
+- 99.9% Pure CO₂ Gas Refills for MIG Welding, Beer and Food in Hanoi, Vietnam: https://www.tanphuchung.com/en/products/co2-gas.html
+- High-Purity Hydrogen Gas (H₂) in Hanoi, Vietnam: https://www.tanphuchung.com/en/products/hydrogen-gas.html
+- High-Purity Methane Gas (CH₄) in Hanoi, Vietnam: https://www.tanphuchung.com/en/products/methane-gas.html
+- High-Purity Nitrogen Gas (N₂) in Hanoi: https://www.tanphuchung.com/en/products/nitrogen-gas.html
+- 99.5% Industrial Oxygen (O₂) Cylinders – Door Delivery in Hanoi: https://www.tanphuchung.com/en/products/oxygen-gas.html
+
+### 简体中文产品页面
+
+- 选购CO₂干冰方块、块状、颗粒——越南河内-78.5°C深度冷藏: https://www.tanphuchung.com/zh/products/dry-ice.html
+- 扎啤系统用Valpar柔性编织管: https://www.tanphuchung.com/zh/products/valpar-beverage-tubing.html
+- Micro Matic减压阀，稳定控制气体压力: https://www.tanphuchung.com/zh/products/micro-matic-regulator.html
+- Talos双表减压阀，压力监测更方便: https://www.tanphuchung.com/zh/products/talos-regulator.html
+- 购买5.0高纯氩气（Ar）– 8L、40L气瓶，河内快速配送: https://www.tanphuchung.com/zh/products/argon-gas.html
+- 越南河内纯度99.9%二氧化碳（CO₂）充装，适用于MIG焊接、啤酒与食品: https://www.tanphuchung.com/zh/products/co2-gas.html
+- 越南河内高纯氢气（H₂）: https://www.tanphuchung.com/zh/products/hydrogen-gas.html
+- 越南河内高纯甲烷气体（CH₄）: https://www.tanphuchung.com/zh/products/methane-gas.html
+- 河内高纯氮气（N₂）: https://www.tanphuchung.com/zh/products/nitrogen-gas.html
+- 99.5%工业氧气（O₂）气瓶 – 河内送货上门: https://www.tanphuchung.com/zh/products/oxygen-gas.html
 
 ## Contact intent routing
 
